@@ -15,36 +15,37 @@ This sample demonstrates how to perform single-click editing of a Boolean column
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2026**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the `SingleClickEditing.sln` solution file.
-3. Restore all NuGet packages.
-4. Ensure the `SingleClickEditing` project is selected as the startup project if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`SingleClickEditing.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the folder containing `SingleClickEditing.csproj`.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `SingleClickEditing.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `Pages/` — contains the Blazor page implementing the Syncfusion DataGrid and Boolean column template with `SfCheckBox`.
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
